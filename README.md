@@ -1,6 +1,12 @@
 # penurunan-tanah-pantura
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Bencana%20%26%20Kebencanaan-F97316?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Analisis tren penurunan tanah dari data time-series InSAR, interpolasi IDW, dan peta proyeksi penurunan kumulatif 5/10/15 tahun ke depan.
+
+![Preview penurunan-tanah-pantura](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -40,3 +46,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
